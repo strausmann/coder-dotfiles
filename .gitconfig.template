@@ -1,0 +1,9 @@
+[user]
+    name = Björn Strausmann
+    email = strausmannservices@googlemail.com
+[core]
+    editor = nano
+[init]
+    defaultBranch = main
+[pull]
+    rebase = true
